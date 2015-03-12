@@ -23,20 +23,53 @@ _index.html_
 </form>
 ```
 
-Now let's add some JavaScript to _js/listly.js_.
+Now add some JavaScript to _js/listly.js_.
+
+Create a function called `Listly`, and follow the constructor pattern.
 
 _js/listly.js_
 ```js
-function Listly() {
+    1 function Listly() {
+    2
+    3   function Listly() {
+    4   }
+    5
+    6   return Listly;
+    7 }
+    8 
+    9 var listly = new Listly();
+```
 
-  function Listly() {
-    this.tasks = [];
+Throughout the guide, when I refer to `Listly`, I'm referring to the constructor function—that is, the _inner_ `Listly` function. If I need to refer to its container, I'll explicity call it the _outer_ `Listly` function.
 
-    var self = this;
-  }
-  
-  return Listly;
-}
+In `Listly`, add a `tasks` property to hold our notes. Initialize it as an empty array.
 
-var listly = new Listly();
+_js/listly.js_
+```js
+    3 function Listly() {
+    4
+    5   function Listly() {
+    6     this.tasks = [];
+    7   }
+    8  
+    9   return Listly;
+   10 }
+   11 
+   12 var listly = new Listly();
+```
+
+Now add a local variable called `self` and set it `this`, which will be the `Listly` function/object. You'll need a way to access `Listly` from inside closures later, and `self` gives you an easy means to do so.
+
+_js/listly.js_
+```js
+    3 function Listly() {
+    4
+    5   function Listly() {
+    6     this.tasks = [];
+    7   }
+    8  
+    9   return Listly;
+   10 }
+   11 
+   12 var listly = new Listly();
 ```
