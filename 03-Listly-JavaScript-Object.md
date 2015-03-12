@@ -53,4 +53,4 @@ _js/listly.js_
    12 var listly = new Listly();
 ```
 
-### [[Next: Install Google Chrome|01 Google Chrome]]
+### [[Next: Add Tasks to the List|04 Add Tasks to the List]]
