@@ -35,16 +35,16 @@ _js/listly.js_
    10 var listly = new Listly();
 ```
 
-Now add a local variable called `self` and set it `this`, which will be the `Listly` function/object. You'll need a way to access `Listly` from inside closures later, and `self` gives you an easy means to do so.
+Now add a local variable called `self` and set it `this`, which will be the `Listly` function/object. You'll need a way to access `Listly` from inside closures later, and `self` gives you an easy means to do so. In fact, assign `self` before assigning the `tasks` property, and use `self` in place of `this` in `this.tasks`.
 
 _js/listly.js_
 ```js
     1 function Listly() {
     2
     3   function Listly() {
-    4     this.tasks = [];
-    5
->   6     var self = this;
+>   4     var self = this;
+>   5
+>   6     self.tasks = [];
     7   }
     8  
     9   return Listly;
