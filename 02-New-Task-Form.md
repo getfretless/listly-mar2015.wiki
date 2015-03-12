@@ -46,26 +46,28 @@ In `Listly`, add a `tasks` property to hold our notes. Initialize it as an empty
 
 _js/listly.js_
 ```js
-    3 function Listly() {
-    4
-    5   function Listly() {
-    6     this.tasks = [];
-    7   }
-    8  
-    9   return Listly;
-   10 }
-   11 
-   12 var listly = new Listly();
+    1 function Listly() {
+    2
+    3   function Listly() {
+>   4     this.tasks = [];
+    5   }
+    6  
+    7   return Listly;
+    8 }
+    9 
+   10 var listly = new Listly();
 ```
 
 Now add a local variable called `self` and set it `this`, which will be the `Listly` function/object. You'll need a way to access `Listly` from inside closures later, and `self` gives you an easy means to do so.
 
 _js/listly.js_
 ```js
-    3 function Listly() {
-    4
-    5   function Listly() {
-    6     this.tasks = [];
+    1 function Listly() {
+    2
+    3   function Listly() {
+    4     this.tasks = [];
+    5
+>   6     var self = this;
     7   }
     8  
     9   return Listly;
