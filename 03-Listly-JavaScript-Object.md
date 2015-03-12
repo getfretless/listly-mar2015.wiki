@@ -17,7 +17,7 @@ _js/listly.js_
     9 var listly = new Listly();
 ```
 
-Throughout the guide, when I refer to `Listly`, I'm referring to the constructor function—that is, the _inner_ `Listly` function. If I need to refer to its container, I'll explicity call it the _outer_ `Listly` function.
+Throughout the guide, when I refer to `Listly`, I'm referring to the constructor function—that is, the _inner_ `Listly` function. If I need to refer to its container, I'll explicitly call it the _outer_ `Listly` function.
 
 In `Listly`, add a `tasks` property to hold our notes. Initialize it as an empty array.
 
