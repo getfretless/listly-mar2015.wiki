@@ -6,6 +6,7 @@ In the process of building this app, you'll learn how to do the following things
 
 * Traverse and manipulate DOM elements with jQuery
 * Handle events the jQuery way
+* Treat functions as objects and understand scope in closures
 * Understand the value of `this` in a variety of contexts
 * Use the _constructor_ pattern to instantiate JavaScript objects
 * Use HTML 5 localStorage to persist data
