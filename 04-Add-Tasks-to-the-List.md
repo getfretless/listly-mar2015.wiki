@@ -6,7 +6,7 @@ We need to wire up our form to add items to the task list.
 
 Listen to your friend Carl Sagan. He's a cool dude.
 
-To setup an event handler on a form, you must first have the form. The [`jQuery` function](http://api.jquery.com/jQuery/), usually invoked as the `$` function, gets elements from the DOM. It accepts a CSS-style selector and returns all matches<sup><a name="foot1link" href="#foot1note">1</a></sup>, much like `document.querySelectorAll`.<sup><a name="foot1link" href="#foot2note">2</a></sup>
+To setup an event handler on a form, you must first have the form. The [`jQuery` function](http://api.jquery.com/jQuery/), usually invoked as the `$` function, gets elements from the DOM. It accepts a CSS-style selector and returns all matches<sup><a name="foot1link" href="#foot1">1</a></sup>, much like `document.querySelectorAll`.<sup><a name="foot1link" href="#foot2">2</a></sup>
 
 jQuery's implementation has a number of differences. Most significant is that what it returns is not simply an array of DOM elements; it's a special array-like collection of jQuery objects that _contain_ the actual DOM elements. Wrapping them in the jQuery object allows us to call an assortment of jQuery functions to traverse and manipulate them. We can also call these functions on the collection itself, and they will be applied to all elements in the collection.
 
