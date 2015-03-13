@@ -164,4 +164,4 @@ _js/listly.js_
 
 <a name="foot2"><sup>2</sup></a> When jQuery first arrived on the scene, `querySelectorAll` didn't yet exist, and the jQuery 1.x branch continues to support browsers that lack the built-in function. [&#8617;](#foot2link)
 
-### [[Next: Save and Load Tasks To/From `localStorage`|05 Save and Load Tasks To/From localStorage]]
+### [[Next: Save and Load Tasks To/From localStorage|05 Save and Load Tasks To/From localStorage]]
