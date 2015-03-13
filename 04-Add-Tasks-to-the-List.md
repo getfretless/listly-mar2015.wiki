@@ -22,7 +22,7 @@ In jQuery, we can add event handlers by calling the `on` method of a jQuery coll
 
 > `.on( events [, selector ] [, data ], handler )`
 
-For now, we'll ignore the optional `selector` and `data` parameters. We need to pass it a string naming the event we're handling (`submit`), and a function to act as the handler. W can pass it in as an anonymous function, or as a reference to a named function.
+For now, we'll ignore the optional `selector` and `data` parameters. We need to pass it a string naming the event we're handling (`submit`), and a function to act as the handler. We can pass it in as an anonymous function, or as a reference to a named function.
 
 For now, pass it as an anonymous function. As with traditional event handlers, it will receive an event as an argument, but this time it's jQuery's normalized [`Event` object](http://api.jquery.com/category/events/event-object/) that deals with some cross-platform inconsistencies for us.
 
