@@ -2,7 +2,9 @@
 
 Now add some JavaScript to _js/listly.js_.
 
-Create a function called `Listly`, following the constructor pattern. Instantiate an object from `Listly` at the bottom of the script.
+Create a function called `Listly`, following the constructor pattern, and remember to immediately invoke the outer function.
+
+Instantiate an object from `Listly` at the bottom of the script using `new`.
 
 _js/listly.js_
 ```js
