@@ -6,13 +6,13 @@ Create a function called `Listly`, following the constructor pattern. Instantiat
 
 _js/listly.js_
 ```js
-    1 function Listly() {
+    1 var Listly = Listly() {
     2
     3   function Listly() {
     4   }
     5
     6   return Listly;
-    7 }
+    7 }();
     8 
     9 var listly = new Listly();
 ```
@@ -23,14 +23,14 @@ In `Listly`, add a `tasks` property to hold our notes. Initialize it as an empty
 
 _js/listly.js_
 ```js
-    1 function Listly() {
+    1 var Listly = Listly() {
     2
     3   function Listly() {
 >   4     this.tasks = [];
     5   }
     6  
     7   return Listly;
-    8 }
+    8 }();
     9 
    10 var listly = new Listly();
 ```
@@ -39,7 +39,7 @@ Now add a local variable called `self` and set it `this`, which will be the `Lis
 
 _js/listly.js_
 ```js
-    1 function Listly() {
+    1 var Listly = Listly() {
     2
     3   function Listly() {
 >   4     var self = this;
@@ -48,7 +48,7 @@ _js/listly.js_
     7   }
     8  
     9   return Listly;
-   10 }
+   10 }();
    11 
    12 var listly = new Listly();
 ```
