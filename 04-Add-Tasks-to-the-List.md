@@ -160,7 +160,7 @@ _js/listly.js_
    20 var listly = new Listly();
 ```
 
-<small id="foot1"><sup>1</sup> It can also accept a string of HTML and build a DOM element from it! [↩](#foot1link)</small>
+<small id="foot1"><sup>1</sup> It can also accept a string of HTML and build a DOM element from it! [&#8617;](#foot1link)</small>
 
 <small id="foot2"><sup>2</sup> When jQuery first arrived on the scene, `querySelectorAll` didn't yet exist, and the jQuery 1.x branch continues to support browsers that lack the built-in function. [↩](#foot2link)</small>
 
