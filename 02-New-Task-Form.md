@@ -42,7 +42,7 @@ _js/listly.js_
 
 Throughout the guide, when I refer to `Listly`, I'm referring to the constructor function—that is, the _inner_ `Listly` function. If I need to refer to its container, I'll explicity call it the _outer_ `Listly` function.
 
-In `Listly`, add a `tasks` property to hold our notes. Initialize it as an empty array.
+In `Listly`, add a `tasks` property to hold our notes. It will hold our notes in a place where they're easily accessed and don't have to be grabbed from the `<ol>` every time. Initialize it as an empty array.
 
 _js/listly.js_
 ```js
