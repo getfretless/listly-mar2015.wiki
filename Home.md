@@ -2,6 +2,8 @@
 
 This wiki will guide you through the process of building Listly, an offline web app that stores and retrieves data to/from localStorage using HTML 5 and JavaScript.
 
+Yes, it's Yet Another To-Do List. It's a popular class of app for tutorials, because the objects we're modeling are easy to understand, and we can add a decent amount of interesting interaction.
+
 In the process of building this app, you'll learn how to do the following things:
 
 * Traverse and manipulate DOM elements with jQuery
