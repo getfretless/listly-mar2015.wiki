@@ -27,7 +27,3 @@ We can clear `localStorage` with the `clear` function.
 ```js
 > localStorage.clear();
 ```
-
-
-
-### [[Next: Install Google Chrome|01 Google Chrome]]
